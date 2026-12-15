@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红杏首页视频网站入口免_高清视频在线观看_免费视频平台导航</title>
+<meta name="description" content="红杏首页视频网站入口免导航站，汇总高清视频在线观看入口、免费视频平台资源与使用指南，帮助用户快速找到心仪的视频内容与观看方式。">
+<meta name="keywords" content="红杏首页视频网站入口免,高清视频在线观看,免费视频平台导航">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#c2385a;
+  --brand-deep:#8f1f3f;
+  --brand-soft:#fbe9ee;
+  --accent:#2f7d8c;
+  --ink:#241f22;
+  --ink-soft:#5a5157;
+  --line:#e8dfe3;
+  --bg:#fdf8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(143,31,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,3vw,1.75rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,248,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.02rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+  border:1px solid var(--brand);border-radius:999px;
+  padding:.28em .85em;background:var(--brand-soft);
+}
+.logo:hover{text-decoration:none;background:var(--brand);color:#fff}
+nav.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5em .8em;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.45em .8em;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+.hero{
+  background:linear-gradient(150deg,#fff 0%,var(--brand-soft) 60%,#e9f3f4 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--brand);
+  border-radius:999px;padding:.2em .9em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.7em 1.4em;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 46px rgba(143,31,63,.18);
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.8rem;color:var(--ink-soft);background:#fff;padding:.55em .8em;
+}
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  font-size:.8rem;letter-spacing:1.5px;color:var(--accent);font-weight:700;
+}
+.sec-head p{color:var(--ink-soft);margin-bottom:0}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 2px 10px rgba(36,31,34,.03);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e0c6cf;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6em}
+.card .meta{font-size:.8rem;color:var(--accent);letter-spacing:.5px}
+.thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem}
+.thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42em 1em;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.mini{
+  font-size:.82rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:8px;padding:.32em .75em;cursor:pointer;transition:all .15s;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.mini.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1em 1.1em;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{display:none;padding:0 1.1em 1.05em;color:var(--ink-soft);font-size:.94rem}
+.faq-a.open{display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem .6rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.2rem}
+.timeline li{margin-bottom:1.2rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.63rem;top:.55em;width:9px;height:9px;
+  border-radius:50%;background:var(--brand);
+}
+.timeline time{font-size:.8rem;color:var(--accent);letter-spacing:.5px}
+.timeline p{margin:.2em 0 0;color:var(--ink-soft);font-size:.94rem}
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#fdeef2;max-width:52ch;margin:0 auto 1.3rem}
+footer.site-foot{background:#241f22;color:#d9d2d5;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site-foot a{color:#f3c9d4}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.4em}
+.copy{text-align:center;font-size:.82rem;color:#9a9195;margin-top:2rem;border-top:1px solid #3a3236;padding-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;
+  z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.main-nav{margin-left:0;width:100%;display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding-bottom:.6rem}
+  nav.main-nav a{padding:.6em .4em;border-radius:0;border-bottom:1px solid var(--line)}
+  .g3,.g2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">红杏首页视频网站入口免</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">入口指南</a></li>
+        <li><a href="#channels">频道导航</a></li>
+        <li><a href="#picks">精选专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">高清 · 免费 · 直达</span>
+        <h1 id="heroTitle">红杏首页视频网站入口免：一站式高清视频在线观看导航</h1>
+        <p class="lead">整理红杏首页视频网站入口免相关的高清视频在线观看信息，聚合免费视频平台导航、频道分类与使用说明，让你在海量视频内容中快速定位想看的那一类，减少无效点击与反复搜索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看频道导航</a>
+          <a class="btn btn-ghost" href="#guide">了解入口使用</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=960&q=70" alt="客厅大屏播放高清视频的观看场景，对应红杏首页视频网站入口免的高清视频在线观看体验" width="960" height="600" loading="lazy">
+        <figcaption>大屏高清播放场景示意 · 内容为导航介绍</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ENTRY GUIDE</span>
+        <h2 id="guideTitle">入口指南：红杏首页视频网站入口免的正确打开方式</h2>
+        <p>对于第一次接触红杏首页视频网站入口免的用户来说，最关心的往往不是内容有多少，而是如何稳定、顺畅地进入页面并找到播放区域。下面从访问路径、页面结构与设备适配三个角度做说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>访问路径清晰</h3>
+          <p>红杏首页视频网站入口免的入口通常集中在首页顶部导航与轮播区域，首页承担了内容分发与分类索引的双重作用。建议先浏览首页栏目分区，再决定进入哪一类频道，能有效减少来回跳转。</p>
+          <p class="meta">路径 · 首页 → 分类 → 播放页</p>
+        </article>
+        <article class="card">
+          <h3>页面结构解读</h3>
+          <p>典型首页会包含推荐位、分类导航、更新列表与搜索框四个部分。推荐位负责展示近期热度较高的内容，分类导航决定了内容边界，更新列表方便按时间顺序追更，搜索框则用于精准定位。</p>
+          <p class="meta">结构 · 推荐 / 分类 / 更新 / 搜索</p>
+        </article>
+        <article class="card">
+          <h3>多设备适配</h3>
+          <p>在电脑端，宽屏布局可以同时呈现更多信息；在手机端，首页一般会折叠为纵向卡片流，点击区域更大。切换到平板时，注意横竖屏切换后的排版变化，避免点击错位。</p>
+          <p class="meta">适配 · 电脑 / 平板 / 手机</p>
+        </article>
+      </div>
+      <div class="grid g2" style="margin-top:1.3rem">
+        <article class="card">
+          <h3>网络与画质建议</h3>
+          <p>高清视频在线观看对带宽有一定要求。若播放过程中出现缓冲，可先降低清晰度档位，再检查本地网络是否被其他设备占用。免费视频平台导航页面通常会标注清晰度选项，进入播放页后可按需切换。</p>
+        </article>
+        <article class="card">
+          <h3>时间段与加载速度</h3>
+          <p>晚间时段访问量较集中，页面资源加载可能略慢。可以优先打开首页缓存较多的分类页，再进入具体内容。合理利用浏览器收藏功能，把常用入口固定在书签栏，也能缩短每次访问的操作步骤。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CHANNELS</span>
+        <h2 id="channelsTitle">频道导航：按内容类型筛选高清视频资源</h2>
+        <p>频道分类是红杏首页视频网站入口免体验中最实用的部分。点击下方标签可以快速过滤频道卡片，找到与你当前需求最接近的视频类别。</p>
+      </div>
+
+      <div class="filters" id="chipRow" role="group" aria-label="频道类型筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部频道</button>
+        <button class="chip" data-cat="film" aria-pressed="false">影视剧场</button>
+        <button class="chip" data-cat="doc" aria-pressed="false">纪录人文</button>
+        <button class="chip" data-cat="life" aria-pressed="false">生活方式</button>
+        <button class="chip" data-cat="tech" aria-pressed="false">数码科技</button>
+        <button class="chip" data-cat="music" aria-pressed="false">音乐现场</button>
+      </div>
+
+      <div class="grid g3" id="channelGrid">
+        <article class="card channel" data-cat="film">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="影院放映厅内的影视剧场场景，对应红杏首页视频网站入口免的影视剧场频道" loading="lazy" width="640" height="360"></div>
+          <h3>影视剧场</h3>
+          <p>聚合影迷关注的剧情长片与短片单元，按题材、地区与年份切分，适合周末集中观看。频道页会列出分集信息与简要剧情标签，便于判断是否合口味。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="126">点赞 <span>126</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+        <article class="card channel" data-cat="doc">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="自然山峦与晨雾的纪录画面，对应红杏首页视频网站入口免的纪录人文频道" loading="lazy" width="640" height="360"></div>
+          <h3>纪录人文</h3>
+          <p>自然、历史与城市观察类纪录片集合，画面质量普遍较高，适合使用大屏观看。免费视频平台导航中这类内容往往支持多档清晰度切换。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="98">点赞 <span>98</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+        <article class="card channel" data-cat="life">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=640&q=70" alt="健康餐食与生活方式的视频画面，对应红杏首页视频网站入口免的生活方式频道" loading="lazy" width="640" height="360"></div>
+          <h3>生活方式</h3>
+          <p>围绕饮食、居家与出行的轻量内容，单集时长通常较短，适合通勤或碎片时间浏览。频道会定期整理专题合集，方便连续观看。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="77">点赞 <span>77</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+        <article class="card channel" data-cat="tech">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=70" alt="数码科技团队协作与设备展示画面，对应红杏首页视频网站入口免的数码科技频道" loading="lazy" width="640" height="360"></div>
+          <h3>数码科技</h3>
+          <p>新产品体验、软件技巧与前沿观察类内容，适合关注技术趋势的观众。频道内视频信息量较大，建议配合倍速与收藏功能使用。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="143">点赞 <span>143</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+        <article class="card channel" data-cat="music">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=70" alt="音乐会现场灯光与乐手表演画面，对应红杏首页视频网站入口免的音乐现场频道" loading="lazy" width="640" height="360"></div>
+          <h3>音乐现场</h3>
+          <p>现场演出、器乐演奏与音乐人访谈的合辑，重视音画同步表现。使用耳机观看体验更佳，频道页会标注演出年份与场地类型。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="112">点赞 <span>112</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+        <article class="card channel" data-cat="film">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="电影放映机与胶片盘画面，对应红杏首页视频网站入口免的影视剧场片单整理" loading="lazy" width="640" height="360"></div>
+          <h3>片单整理</h3>
+          <p>按主题打包的影视片单，例如同一导演作品、同一年代经典或某一类型集合。片单页会给出观看顺序建议，减少选择成本。</p>
+          <div class="tool-row">
+            <button class="mini like" data-count="69">点赞 <span>69</span></button>
+            <button class="mini fav">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" class="meta" style="color:var(--ink-soft);font-size:.9rem;margin-top:1rem" aria-live="polite">当前展示全部 6 个频道。</p>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FEATURED</span>
+        <h2 id="picksTitle">精选专题：值得停留的高清视频内容</h2>
+        <p>专题按内容线索组织，围绕红杏首页视频网站入口免的常见使用场景，给出可操作的观看建议与内容背景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>专题一：如何用分类页规划一周观看清单</h3>
+          <p>先把感兴趣的频道加入收藏，再按更新列表挑选近期上新内容，最后统一在周末集中观看。这样的顺序可以避免反复浏览同类信息，也便于维持清晰的观看节奏。对于喜欢纪录片的观众，可优先关注人文与自然两个子类。</p>
+        </article>
+        <article class="card">
+          <h3>专题二：大屏观看的画质与音量设置</h3>
+          <p>将设备与播放端连接后，先在设置中选择与屏幕分辨率匹配的清晰度档位，再调整音量与字幕大小。部分免费视频平台导航页面会标注是否支持高清投屏，进入播放页前留意相关标识即可。</p>
+        </article>
+        <article class="card">
+          <h3>专题三：短时段的轻量内容选择</h3>
+          <p>通勤、午休等碎片时间更适合单集十分钟以内的轻内容，例如生活技巧、器物介绍或音乐短片。把这类频道固定在首页快捷入口，可以减少每次打开页面后的选择时间。</p>
+        </article>
+        <article class="card">
+          <h3>专题四：收藏夹与观看记录的整理方法</h3>
+          <p>定期清理已看完的收藏，按类型给收藏夹分组，例如「待看」「回看」「参考」。观看记录同样建议按周回顾，把暂时不想继续的内容从列表中移除，保持入口页整洁。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="statsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">OVERVIEW</span>
+        <h2 id="statsTitle">内容概览：导航整理的几个关键数据</h2>
+        <p>以下数据用于说明本站整理视频入口与频道信息的工作量，帮助读者判断内容覆盖范围。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>主要频道</span></div>
+        <div class="stat"><b>32</b><span>整理专题</span></div>
+        <div class="stat"><b>4</b><span>适配终端类型</span></div>
+        <div class="stat"><b>2026</b><span>内容更新年份</span></div>
+      </div>
+
+      <h3 style="margin-top:2rem">近期整理动态</h3>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <p>补充影视剧场频道下的片单分类说明，新增按年代与地区划分的观看建议。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <p>优化移动端频道卡片的点击区域，调整高清视频在线观看相关提示文案的位置。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <p>新增纪录人文频道的专题条目，整理自然与城市观察类内容的观看顺序。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于红杏首页视频网站入口免</h2>
+        <p>整理用户在使用入口与浏览频道时经常提出的问题，点击问题即可展开回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">首页入口和分类页有什么区别？</button>
+        <div class="faq-a"><p>首页入口承担推荐与索引功能，适合快速了解近期内容分布；分类页则按类型收拢内容，适合已有明确观看方向的用户。两者配合使用，可以先在首页发现，再去分类页持续跟进。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有的视频加载较慢？</button>
+        <div class="faq-a"><p>影响加载速度的因素包括本地网络状况、同时访问的设备数量以及内容本身的清晰度档位。可以尝试降低清晰度、关闭后台占用带宽的程序，或更换访问时间段。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上如何更方便地管理收藏？</button>
+        <div class="faq-a"><p>建议在移动端使用浏览器自带的收藏功能，并按频道建立文件夹。定期整理重复条目，把已经看完的内容归档，能显著减少后续查找时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费视频平台导航页面提供哪些信息？</button>
+        <div class="faq-a"><p>通常会标注频道分类、内容更新频率、清晰度选项与终端适配情况。这些信息可以帮助用户判断某个入口是否符合当前设备的观看条件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看记录如何按周整理更高效？</button>
+        <div class="faq-a"><p>先在周末统一打开观看记录，把本周已看完的条目删除或归档，再把仍想继续的内容移入“待看”分组。坚持几周后，入口页会保持清爽，查找效率也会提高。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="aboutTitle">关于本站的内容整理方式</h2>
+        <p>本站围绕红杏首页视频网站入口免这一主题，整理频道分类、入口使用与高清视频在线观看相关的说明信息，所有内容以导航介绍与使用建议为主，帮助读者更高效地浏览与筛选。</p>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>红杏首页视频网站入口免</h3>
+        <p style="font-size:.9rem">提供高清视频在线观看导航、免费视频平台分类索引与使用说明，内容持续整理更新。</p>
+      </div>
+      <div>
+        <h3>快速跳转</h3>
+        <ul>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#picks">精选专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>频道与专题信息整理</li>
+          <li>适配多终端浏览</li>
+          <li>内容更新于 2026 年</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 红杏首页视频网站入口免导航 · 内容仅作分类与使用说明参考</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 频道标签筛选
+  var chips = document.querySelectorAll('#chipRow .chip');
+  var cards = document.querySelectorAll('.channel');
+  var hint = document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-cat');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      hint.textContent = cat === 'all'
+        ? '当前展示全部 ' + shown + ' 个频道。'
+        : '已筛选「' + chip.textContent.trim() + '」，共 ' + shown + ' 个频道。';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      toast(on ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏 ✓' : '收藏';
+      toast(on ? '已加入收藏，稍后可在列表中查看' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红杏首页视频网站入口免",
+  "url": "https://example.com/",
+  "description": "红杏首页视频网站入口免导航站，汇总高清视频在线观看入口、免费视频平台资源与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红杏首页视频网站入口免导航",
+    "foundingDate": "2026"
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "首页入口和分类页有什么区别？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "首页入口承担推荐与索引功能，适合快速了解近期内容分布；分类页则按类型收拢内容，适合已有明确观看方向的用户。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "免费视频平台导航页面提供哪些信息？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "通常会标注频道分类、内容更新频率、清晰度选项与终端适配情况，帮助用户判断入口是否符合当前设备的观看条件。"
+        }
+      }
+    ]
+  }
+}
+</script>
+</body>
+</html>
