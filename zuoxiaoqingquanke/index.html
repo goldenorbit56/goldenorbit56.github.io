@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>左小青全课_左小青表演课程_左小青演艺教学体系</title>
+<meta name="description" content="左小青全课是面向演员与表演爱好者的系统课程平台，涵盖台词、肢体、情绪与镜头训练，帮助学员在左小青全课体系中完成从基础到实战的进阶。">
+<meta name="keywords" content="左小青全课,左小青,表演课程,演员训练,台词训练,镜头表演">
+<meta name="author" content="左小青全课">
+<link rel="canonical" href="https://www.zuoxiaoqingquanke.example/">
+<meta property="og:title" content="左小青全课_左小青表演课程_左小青演艺教学体系">
+<meta property="og:description" content="左小青全课以台词、肢体、情绪与镜头训练为核心，提供系统化演员进阶路径与实战案例解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-dark:#124a47;
+    --brand-light:#3f9d96;
+    --accent:#e0a13b;
+    --ink:#1d2b2a;
+    --ink-soft:#4a5e5c;
+    --line:#d6e2e0;
+    --bg:#f5f9f8;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(20,60,58,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+    color:var(--brand-dark);letter-spacing:.02em;text-decoration:none;
+  }
+  .logo .mark{
+    width:2.1rem;height:2.1rem;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+    box-shadow:var(--shadow);
+  }
+  nav.main-nav ul{
+    list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+  }
+  nav.main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    font-weight:600;color:var(--ink-soft);font-size:.94rem;
+    transition:background .25s,color .25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{background:#e6f1ef;color:var(--brand-dark);text-decoration:none;}
+  nav.main-nav a.active{background:var(--brand);color:#fff;}
+  .menu-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;
+    font-size:1.35rem;line-height:1;width:44px;height:44px;border-radius:12px;cursor:pointer;
+  }
+  .header-tools{display:flex;align-items:center;gap:.5rem;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 82% 12%,rgba(63,157,150,.28),transparent 46%),
+      radial-gradient(circle at 8% 88%,rgba(224,161,59,.20),transparent 42%),
+      linear-gradient(150deg,#0f3c3a,#1f6f6b 62%,#2f8b85);
+    color:#eef8f7;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:44px 44px;opacity:.55;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);
+    align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    border-radius:999px;padding:.28rem .9rem;font-size:.82rem;letter-spacing:.08em;
+  }
+  .hero h1{
+    font-size:clamp(1.9rem,4.4vw,3.05rem);
+    line-height:1.24;margin:.9rem 0 .8rem;color:#fff;font-weight:800;
+    letter-spacing:.01em;
+  }
+  .hero p.lead{font-size:clamp(.98rem,1.35vw,1.12rem);color:#d9ecea;max-width:36em;margin:0 0 1.5rem;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn:hover{transform:translateY(-2px);text-decoration:none;}
+  .btn-primary{background:var(--accent);color:#2b1d00;box-shadow:0 8px 22px rgba(224,161,59,.32);}
+  .btn-primary:hover{background:#f0b452;color:#2b1d00;}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.42);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+  .hero-stats div span{font-size:.82rem;color:#bcdcd8;}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+  .hero-figure figcaption{
+    background:rgba(6,26,25,.72);color:#cfe6e3;font-size:.8rem;
+    padding:.55rem .85rem;letter-spacing:.04em;
+  }
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+  .sec-head{max-width:46rem;margin-bottom:1.8rem;}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+    color:var(--brand);background:#e2f0ee;border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;
+  }
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.2rem 0 .6rem;color:var(--ink);}
+  h3{font-size:clamp(1.05rem,1.5vw,1.22rem);margin:0 0 .5rem;color:var(--brand-dark);}
+  p{margin:0 0 .9rem;color:var(--ink-soft);}
+  .alt{background:#eef5f4;}
+
+  /* Grids */
+  .grid{display:grid;gap:clamp(1rem,2vw,1.6rem);}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem 1.3rem;box-shadow:0 2px 10px rgba(20,60,58,.05);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d5d1;}
+  .card .num{
+    display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;
+    background:#e2f0ee;color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+  }
+  .card p:last-child{margin-bottom:0;}
+
+  /* Feature module with image */
+  .feature{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+  }
+  .feature figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .feature figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .5s;}
+  .feature figure:hover img{transform:scale(1.04);}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+  .checklist li{position:relative;padding-left:1.7rem;color:var(--ink-soft);}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;
+    width:1.25rem;height:1.25rem;border-radius:50%;
+    background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+  }
+
+  /* Filter / search */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    margin-bottom:1.4rem;background:#fff;padding:.8rem;border-radius:var(--radius);
+    border:1px solid var(--line);box-shadow:0 2px 10px rgba(20,60,58,.05);
+  }
+  .toolbar input[type=search]{
+    flex:1 1 15rem;padding:.62rem .95rem;border-radius:999px;
+    border:1px solid var(--line);font-size:.95rem;font-family:inherit;color:var(--ink);
+    background:#f7fbfa;
+  }
+  .toolbar input[type=search]:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.16);}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    border:1px solid var(--line);background:#f7fbfa;color:var(--ink-soft);
+    padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+    font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{background:#e6f1ef;color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+  .empty-note{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center;}
+
+  /* Course cards */
+  .course-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(20,60,58,.05);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .course-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .course-card .thumb{position:relative;}
+  .course-card .thumb img{aspect-ratio:16/10;object-fit:cover;}
+  .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(31,111,107,.92);color:#fff;
+    font-size:.74rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .course-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .course-meta{font-size:.8rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.5rem .9rem;}
+  .course-body p{margin:0;font-size:.92rem;}
+  .card-actions{
+    display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.85rem;
+    border-top:1px dashed var(--line);flex-wrap:wrap;
+  }
+  .act{
+    border:1px solid var(--line);background:#f7fbfa;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem .8rem;font-size:.84rem;font-weight:600;cursor:pointer;
+    font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+  }
+  .act:hover{background:#e6f1ef;color:var(--brand-dark);border-color:#b9d5d1;}
+  .act.liked{background:#fdecee;border-color:#f3b8c0;color:#b8344a;}
+  .act.saved{background:#fdf3e2;border-color:#eccb92;color:#8a5a10;}
+
+  /* FAQ */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    margin-bottom:.75rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;
+    font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.15rem;cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f2f9f8;}
+  .faq-q .ico{color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto;}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 1.15rem;font-size:.93rem;color:var(--ink-soft);
+  }
+  .faq-item.open .faq-a{max-height:24rem;padding-bottom:1.05rem;}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:.72rem;top:.3rem;bottom:.3rem;width:2px;
+    background:linear-gradient(var(--brand-light),transparent);
+  }
+  .timeline li{position:relative;padding:0 0 1.4rem 2.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:.32rem;top:.55rem;width:.85rem;height:.85rem;
+    border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #e2f0ee;
+  }
+  .timeline h3{margin-bottom:.25rem;}
+  .timeline span.when{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+
+  /* Voices */
+  .voice{padding:1.2rem 1.3rem;background:#fff;border-radius:var(--radius);border-left:4px solid var(--brand-light);box-shadow:0 2px 10px rgba(20,60,58,.05);}
+  .voice blockquote{margin:0 0 .7rem;font-style:normal;color:var(--ink-soft);}
+  .voice .who{font-size:.86rem;font-weight:700;color:var(--brand-dark);}
+  .voice .who small{display:block;font-weight:500;color:var(--ink-soft);}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(135deg,#144f4c,#1f6f6b 60%,#2b817b);
+    color:#eaf6f5;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+    box-shadow:0 18px 40px rgba(15,60,58,.22);
+  }
+  .cta-band h2{color:#fff;margin-top:0;}
+  .cta-band p{color:#cfe6e3;margin-bottom:1.1rem;}
+  .cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .cta-form input{
+    flex:1 1 12rem;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.95rem;
+  }
+  .cta-form input::placeholder{color:#bcdcd8;}
+  .cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2);}
+  .toast-note{font-size:.82rem;color:#ffe1ad;display:none;margin-top:.6rem;}
+
+  /* Footer */
+  footer.site-footer{
+    background:#0e3533;color:#b7d3d0;padding:2.6rem 0 1.4rem;margin-top:1rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+  footer a{color:#b7d3d0;}
+  footer a:hover,footer a:focus{color:#fff;}
+  footer p{color:#9dbfbb;font-size:.9rem;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.84rem;color:#8fb2ae;
+  }
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.6rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.15rem;
+    box-shadow:0 8px 20px rgba(31,111,107,.35);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .to-top:hover{background:var(--brand-dark);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#123f3c;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;z-index:80;opacity:0;pointer-events:none;
+    transition:opacity .3s,transform .3s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(9,32,31,.55);z-index:90;
+    display:none;align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:34rem;width:100%;
+    padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{
+    float:right;border:0;background:#eef5f4;color:var(--ink-soft);
+    width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;
+  }
+  .modal .close:hover{background:#dbeae8;color:var(--ink);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr);}
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+    .feature{grid-template-columns:1fr;}
+    .cta-band{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:block;}
+    nav.main-nav{
+      position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      display:none;box-shadow:var(--shadow);
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem;}
+    nav.main-nav a{border-radius:10px;padding:.7rem .9rem;}
+    .g3,.g2,.g4{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .footer-grid{grid-template-columns:1fr;}
+    section{padding:2rem 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="左小青全课 首页">
+      <span class="mark" aria-hidden="true">左</span>
+      <span>左小青全课</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">课程理念</a></li>
+        <li><a href="#system">课程体系</a></li>
+        <li><a href="#courses">精选课程</a></li>
+        <li><a href="#path">学习路径</a></li>
+        <li><a href="#voices">学员反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">表演训练 · 系统课程 · 实战解析</span>
+        <h1 id="heroTitle">左小青全课：把表演拆解成可练习、可复盘的日常功课</h1>
+        <p class="lead">左小青全课以台词、肢体、情绪与镜头感知四门基础功课为骨架，把抽象的“演得好”转化为可执行的训练步骤。课程面向零基础学员、话剧爱好者与影视新人，用案例拆解、逐句示范与阶段复盘，陪你把每一次练习都变成可积累的进步。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#courses">查看精选课程</a>
+          <a class="btn btn-ghost" href="#system">了解课程体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4大</strong><span>基础功课模块</span></div>
+          <div><strong>120+</strong><span>案例逐句拆解</span></div>
+          <div><strong>36节</strong><span>阶段复盘课</span></div>
+          <div><strong>8周</strong><span>入门到实战周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=70" alt="左小青全课学员在排练厅进行台词与肢体训练的场景" width="1200" height="900" loading="eager">
+        <figcaption>左小青全课 · 排练厅日常训练现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">课程理念</span>
+        <h2 id="whyTitle">为什么左小青全课强调“可练、可查、可复盘”</h2>
+        <p>很多表演学习卡在中间地带：道理都懂，落到镜头前却发紧。左小青全课把训练目标切成小颗粒——一次只解决一个问题，练完立刻自查，再带着记录进入下一轮。这样一来，进步不依赖灵感，而依赖方法。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>从台词逻辑出发</h3>
+          <p>先弄清一句话的潜台词与目的，再决定语气轻重与停顿位置。左小青全课用“目的—障碍—动作”三段式拆解台词，让每一句话都有可交代的理由，避免为情绪而情绪。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>让肢体先于情绪</h3>
+          <p>情绪很难被直接命令，身体的姿态、重心与呼吸却可以被训练。课程安排重心转移、空间占位与手势收放练习，帮助学员在紧张时先稳住身体，再放开表达。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>镜头前的信息管理</h3>
+          <p>镜头会放大面部细节，也会压缩表演幅度。左小青全课讲解景别与表演强度的对应关系，训练“眼神落点”与“微表情节奏”，让近距离特写依然真实可信。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>用记录代替感觉</h3>
+          <p>每节课后填写简短的复盘表：目标是否达成、出现几次无效动作、下一次改哪一处。左小青全课认为，看得见的记录比“我觉得还行”更能带来长期变化。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>案例对照教学</h3>
+          <p>课程大量使用同一段戏的不同处理方式作对照，先看结果，再回到方法。学员在比较中理解“为什么这样演更顺”，而不是机械模仿某一种表演风格。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>低压力的练习环境</h3>
+          <p>左小青全课采用小组轮流与单人循环相结合的方式，把注意力从“被评价”转向“找问题”。在相对安全的环境里，学员更愿意尝试不成熟的想法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- System -->
+  <section id="system" class="alt" aria-labelledby="systemTitle">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <span class="sec-tag">课程体系</span>
+          <h2 id="systemTitle">左小青全课的四层结构：从基础功课到完整角色</h2>
+          <p>左小青全课不把课程切成彼此孤立的知识点，而是按“身体—声音—情感—镜头”四层递进。每层都有独立训练，又会在综合练习中被反复调用，形成完整链条。</p>
+          <ul class="checklist">
+            <li><strong>身体层：</strong>重心、节奏、空间感与放松训练，解决紧张导致的僵硬。</li>
+            <li><strong>声音层：</strong>气息、咬字、音量控制与语气层次，让台词清楚且不费力。</li>
+            <li><strong>情感层：</strong>情境想象、记忆调用与情绪过渡，避免情绪来去生硬。</li>
+            <li><strong>镜头层：</strong>景别意识、眼神落点、走位与停顿，适配实际拍摄条件。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1000&q=70" alt="左小青全课课堂中的分镜脚本与表演训练笔记" width="1000" height="800" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="grid g2" style="margin-top:2rem;">
+        <article class="card">
+          <h3>入门阶段：把紧张拆开看</h3>
+          <p>入门四周以身体放松与台词清晰为主，练习内容强度适中，每天只需三十分钟。左小青全课在这一阶段强调“先完成，再优化”，允许动作粗糙，但不允许沉默回避。学员会建立第一份训练记录，识别自己最容易发紧的部位。</p>
+        </article>
+        <article class="card">
+          <h3>进阶阶段：让角色有来处</h3>
+          <p>进阶六周加入人物小传、前史梳理与关系练习。左小青全课要求学员为角色写下一段看不到的过去，再把这段过去转化为某个具体的小动作。当角色有了来处，表演自然不再悬浮。</p>
+        </article>
+        <article class="card">
+          <h3>实战阶段：在限制中表达</h3>
+          <p>实战阶段用固定机位、限定走位与短时长台词制造限制，训练学员在约束中找空间。左小青全课认为，真实拍摄很少给到理想条件，能在限制里完成表达，才是稳定的能力。</p>
+        </article>
+        <article class="card">
+          <h3>复盘阶段：把经验留下来</h3>
+          <p>每期结束安排集中复盘，回看练习录像，对照最初目标逐项勾选。左小青全课会整理共性问题清单，帮助学员把这一期的收获带进下一期，而不是练完就散。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">精选课程</span>
+        <h2 id="coursesTitle">左小青全课精选课程与训练专题</h2>
+        <p>以下课程可按方向筛选或直接搜索关键词。每个专题都配有练习清单、常见错误提示与复盘模板，方便你在左小青全课体系中找到当前最需要的部分。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="courseSearch" placeholder="搜索课程，如：台词、情绪、镜头……" aria-label="搜索课程">
+        <div class="chips" role="group" aria-label="按方向筛选课程">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="台词">台词</button>
+          <button class="chip" data-filter="身体">身体</button>
+          <button class="chip" data-filter="情绪">情绪</button>
+          <button class="chip" data-filter="镜头">镜头</button>
+          <button class="chip" data-filter="角色">角色</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前共显示 6 个课程专题。</p>
+      <p class="empty-note" id="emptyNote">没有找到匹配的课程，试试更换关键词，或点击“全部”重新查看。</p>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="course-card" data-cat="台词" data-keywords="台词 潜台词 停顿 咬字">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="左小青全课台词训练课上的文本标注与朗读练习" width="800" height="500" loading="lazy">
+            <span class="badge">台词</span>
+          </div>
+          <div class="course-body">
+            <h3>台词潜台词拆解</h3>
+            <p>学习如何从文本中找出目的、障碍与动作，把一句普通话读出层次，避免平铺直叙。</p>
+            <div class="course-meta"><span>6 课时</span><span>零基础可学</span><span>含练习清单</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">128</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="身体" data-keywords="身体 重心 放松 肢体 空间">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="左小青全课身体训练课中练习重心与空间占位" width="800" height="500" loading="lazy">
+            <span class="badge">身体</span>
+          </div>
+          <div class="course-body">
+            <h3>重心与空间占位</h3>
+            <p>通过重心转移与走位练习，让身体在紧张时依然稳定，动作有方向、有落点，不飘不散。</p>
+            <div class="course-meta"><span>5 课时</span><span>需空旷场地</span><span>含热身方案</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">96</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="情绪" data-keywords="情绪 想象 记忆 过渡 情感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="左小青全课情绪训练课中练习情境想象与情绪过渡" width="800" height="500" loading="lazy">
+            <span class="badge">情绪</span>
+          </div>
+          <div class="course-body">
+            <h3>情绪过渡与情境想象</h3>
+            <p>解决情绪来去生硬的问题，训练从平静到激动的阶梯式过渡，让表演有过程而非结果。</p>
+            <div class="course-meta"><span>7 课时</span><span>含音频引导</span><span>含复盘模板</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">154</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="镜头" data-keywords="镜头 景别 眼神 走位 特写">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="左小青全课镜头表演课中的特写与眼神落点训练" width="800" height="500" loading="lazy">
+            <span class="badge">镜头</span>
+          </div>
+          <div class="course-body">
+            <h3>镜头前的微表情控制</h3>
+            <p>理解景别与表演幅度的关系，掌握眼神落点和停顿节奏，让近景特写真实、不刻意。</p>
+            <div class="course-meta"><span>6 课时</span><span>手机可拍</span><span>含对照案例</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">117</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="角色" data-keywords="角色 人物 小传 关系 前史">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="左小青全课角色构建课中梳理人物小传与关系" width="800" height="500" loading="lazy">
+            <span class="badge">角色</span>
+          </div>
+          <div class="course-body">
+            <h3>人物小传与关系网</h3>
+            <p>为角色补上镜头之外的前史，用具体的小动作承载看不见的过去，让人物站得住、有来处。</p>
+            <div class="course-meta"><span>8 课时</span><span>写作+表演</span><span>含案例库</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">132</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card" data-cat="台词" data-keywords="台词 气息 音量 语气 咬字">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="左小青全课声音训练课中练习气息与音量控制" width="800" height="500" loading="lazy">
+            <span class="badge">台词</span>
+          </div>
+          <div class="course-body">
+            <h3>气息、音量与语气层次</h3>
+            <p>从呼吸支撑练起，学会用气息托住长句，用音量变化制造重点，让声音在压力下依然清楚。</p>
+            <div class="course-meta"><span>5 课时</span><span>每日 15 分钟</span><span>含跟练音频</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-label="点赞这门课程">👍 <span class="count">108</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Path -->
+  <section id="path" class="alt" aria-labelledby="pathTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">学习路径</span>
+        <h2 id="pathTitle">在左小青全课里走完一个完整的八周周期</h2>
+        <p>八周不是硬性期限，而是一条清晰的参照线。你可以按自己的节奏推进，但建议保持每周固定训练次数，让身体和声音形成稳定的记忆。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">第 1—2 周</span>
+          <h3>建立身体与声音基线</h3>
+          <p>完成放松、重心、气息与咬字的基础训练，录下第一段自我介绍作为对照素材。左小青全课建议这一阶段不要急着演，先把身体打开、把声音放出来。</p>
+        </li>
+        <li>
+          <span class="when">第 3—4 周</span>
+          <h3>台词逻辑与潜台词训练</h3>
+          <p>挑选一段三到五句的独白，标出目的与障碍，尝试三种不同处理方式。左小青全课要求每次练习后写三行复盘：改了什么、哪里卡住、下次改哪里。</p>
+        </li>
+        <li>
+          <span class="when">第 5—6 周</span>
+          <h3>情绪过渡与人物前史</h3>
+          <p>为角色写一段镜头之外的前史，设计一个小动作承载这段过往。练习从平静到激动的阶梯式过渡，把每一次情绪变化拆成可以看见的步骤。</p>
+        </li>
+        <li>
+          <span class="when">第 7—8 周</span>
+          <h3>镜头实战与集中复盘</h3>
+          <p>用固定机位完成一段完整表演，回看录像对照最初目标。左小青全课会整理阶段性问题清单，帮助你把这一周期的经验整理成下一周期的起点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">学员反馈</span>
+        <h2 id="voicesTitle">来自左小青全课学员的真实练习记录</h2>
+        <p>以下反馈来自不同阶段的学员，他们分享的不是结论，而是练习过程中具体发生的变化。</p>
+      </div>
+      <div class="grid g2">
+        <article class="voice">
+          <blockquote>“以前一紧张就不敢出声，现在知道先稳住脚、再给呼吸，台词自然就出来了。左小青全课的重心训练对我帮助最大。”</blockquote>
+          <div class="who">林知远<small>话剧社团成员 · 入门阶段</small></div>
+        </article>
+        <article class="voice">
+          <blockquote>“最有用的不是技巧本身，而是每节课后的复盘表。写了几周之后，我发现自己总在同一个停顿上卡住，问题一下就清楚了。”</blockquote>
+          <div class="who">周雨桐<small>影视新人 · 进阶阶段</small></div>
+        </article>
+        <article class="voice">
+          <blockquote>“镜头课让我明白特写不能靠加大表情。把眼神落点找对，幅度收回来，画面反而更有内容。”</blockquote>
+          <div class="who">陈默<small>短剧演员 · 镜头专项</small></div>
+        </article>
+        <article class="voice">
+          <blockquote>“写人物小传的时候很抗拒，觉得没必要。真正演的时候才发现，那些看不见的过去会自己跑出来，让动作有了理由。”</blockquote>
+          <div class="who">苏念<small>表演爱好者 · 实战阶段</small></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faqTitle">关于左小青全课的常见疑问</h2>
+        <p>如果你第一次接触左小青全课，可以先看这几个高频问题，再决定从哪里开始。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有表演基础，能参加左小青全课吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。左小青全课入门阶段专门为零基础设计，前两天只做放松、重心与气息练习，不要求你立刻表演。课程会给出每日三十分钟的具体安排，跟着做即可建立第一批基础。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天需要投入多少时间？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>入门阶段建议每天三十到四十分钟，进阶阶段可增至一小时左右。左小青全课更看重训练的连续性，而不是单次时长；比起周末突击三小时，更推荐工作日每天稳定练一会儿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有专业设备，可以用手机记录练习吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全可以。左小青全课的镜头层训练就按手机拍摄条件设计，强调固定机位与基础光线。设备不是门槛，能否在有限条件里把信息表达清楚，才是训练重点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">左小青全课的课程可以按自己的节奏推进吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。八周周期是建议参照，而非硬性限制。你可以根据工作与学习安排调整每周次数，只要保持每个阶段的练习目标完成，左小青全课体系就不受影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">练习过程中容易产生挫败感，怎么调整？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>左小青全课鼓励把目标拆小：一次只盯一个点，比如今天只解决“站不稳”，其他不评价。配合复盘记录，你会看到微小的变化被留下，挫败感自然降低。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">从今天的一次练习开始，加入左小青全课</h2>
+          <p>留下联系方式，我们会发送入门训练清单与第一期复盘模板，并告知最近的开课安排。你也可以先自己按清单练一周，再决定是否进入完整课程。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="你的邮箱" aria-label="输入邮箱获取入门训练清单" required>
+          <button class="btn btn-primary" type="submit">领取入门清单</button>
+          <p class="toast-note" id="ctaNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>左小青全课</h4>
+        <p>面向演员与表演爱好者的系统课程平台，围绕台词、身体、情绪与镜头四门基础功课，提供可练、可查、可复盘的训练路径。</p>
+      </div>
+      <div>
+        <h4>课程栏目</h4>
+        <ul>
+          <li><a href="#why">课程理念</a></li>
+          <li><a href="#system">课程体系</a></li>
+          <li><a href="#courses">精选课程</a></li>
+          <li><a href="#path">学习路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">学员反馈</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@zuoxiaoqingquanke.example</li>
+          <li>时间：周一至周五 10:00—18:00</li>
+          <li><a href="#ctaTitle">领取入门训练清单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 左小青全课 · 表演训练与课程体系</span>
+      <span>本站内容用于课程介绍与学习指引</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">课程说明</h3>
+    <p id="modalBody">这里展示左小青全课对应课程的补充说明与练习建议。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zuoxiaoqingquanke.example/#website",
+      "url": "https://www.zuoxiaoqingquanke.example/",
+      "name": "左小青全课",
+      "description": "左小青全课是面向演员与表演爱好者的系统课程平台，涵盖台词、肢体、情绪与镜头训练。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.zuoxiaoqingquanke.example/#org",
+      "name": "左小青全课",
+      "url": "https://www.zuoxiaoqingquanke.example/",
+      "description": "提供系统性表演训练课程、案例拆解与学习复盘体系。"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "左小青全课 · 表演训练体系",
+      "description": "围绕台词、身体、情绪与镜头四门基础功课的表演训练课程。",
+      "url": "https://www.zuoxiaoqingquanke.example/"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 滚动高亮导航 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      if(current && href === '#' + current.id){ a.classList.add('active'); }
+      else { a.classList.remove('active'); }
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  window.addEventListener('load', highlight);
+
+  /* 课程筛选与搜索 */
+  var searchInput = document.getElementById('courseSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course-card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + kw;
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchText = (q === '' || text.indexOf(q) > -1);
+      if(matchCat && matchText){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    resultNote.textContent = '当前共显示 ' + visible + ' 个课程专题。';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  var likedCounts = {};
+  document.querySelectorAll('.like-btn').forEach(function(btn, i){
+    var countEl = btn.querySelector('.count');
+    likedCounts[i] = parseInt(countEl.textContent, 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      likedCounts[i] += liked ? 1 : -1;
+      countEl.textContent = likedCounts[i];
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在个人列表中查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* CTA 表单反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var ctaNote = document.getElementById('ctaNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = ctaEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    ctaNote.style.display = 'block';
+    if(ok){
+      ctaNote.textContent = '提交成功，入门训练清单已发送至 ' + val + '。';
+      ctaEmail.value = '';
+      showToast('领取成功，请查收邮箱');
+    } else {
+      ctaNote.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      ctaEmail.focus();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 点击课程标题可打开说明 */
+  document.querySelectorAll('.course-card h3').forEach(function(h3){
+    h3.style.cursor = 'pointer';
+    h3.addEventListener('click', function(){
+      var card = h3.closest('.course-card');
+      var cat = card.getAttribute('data-cat') || '课程';
+      document.getElementById('modalTitle').textContent = h3.textContent + ' · 课程说明';
+      document.getElementById('modalBody').textContent =
+        '这是左小青全课体系中的「' + cat + '」方向专题。课程包含理论拆解、逐句示范与课后练习清单，' +
+        '建议搭配复盘模板使用：每次练习后记录目标完成度、无效动作次数与下一轮改进点，' +
+        '连续三周后回看录像，你会更容易发现自己真实的进步轨迹。';
+      modalMask.classList.add('show');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
